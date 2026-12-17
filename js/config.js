@@ -5,7 +5,7 @@
 window.MI = {
   // Link do App da Web do Google Apps Script (termina em /exec).
   // Enquanto estiver vazio, o site roda em MODO DEMONSTRAÇÃO (horários de mentira).
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbzNtx7KQJ6gFhwOL_m6eYv-dhKeGa8AyFL9zVphYfDMmTbvNJm5hAazhdxmV-Q35auJ/exec',
 
   // Crédito no rodapé
   LINKEDIN_SARAH: '',          // ← link do LinkedIn da Sarah (vazio = o link não aparece)
